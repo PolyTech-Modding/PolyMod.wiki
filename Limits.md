@@ -5,14 +5,14 @@ The API uses rate limits to avoid basic kinds of abuse, these are provided via 3
 - `x-ratelimit-remaining` The amount of requests remaining for the current interval.
 - `x-ratelimit-reset` The time (seconds) left for the interval to reset.
 
-This rate limits are bound to the Authorization provided, and in the case of it not being provided, the IP address of the client is used.
+These rate limits are bound to the Authorization provided, and in the case of it not being provided, the IP address of the client is used.
 I'm sorry if this breaks connections via VPNs or Proxys.
 
 # Bans
 
-You may get banned from creating or using authorization tokens if you are caught abusing the API in a malicious manner,
+You may get banned from creating or using authorization tokens if you are caught abusing the API in a malicious manner.
 You can contact @nitsuga5124#2207 on discord to get the ban reason and a chance to lift your ban,
-bans are permanent, not temporary, this means you must go though this verification process to lift your ban.
+since bans are permanent and not temporary, means you must go through this verification process to lift your ban.
 
 Uploading too many unsafe mods will get your account flagged for review, failing this moderation review may get you banned from uploading.
 
