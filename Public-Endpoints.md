@@ -1,0 +1,1 @@
+Public endpoints and the endpoints that are accessible by everyone. All of these are located on the `/public_api` scope and do not require any authorization, though in the future, if authorization is provided, the rate limits to the endpoints will be higher.
