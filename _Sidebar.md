@@ -1,5 +1,8 @@
 # Pages
 - [Home](https://github.com/PolyTech-Modding/PolyMod-API/wiki)
+- [Contributing](https://github.com/PolyTech-Modding/PolyMod/blob/main/CONTRIBUTING.md)
+- [Changelog](https://github.com/PolyTech-Modding/PolyMod/blob/main/CHANGELOG.md)
+- [Running for yourself](https://github.com/PolyTech-Modding/PolyMod/blob/main/README.md)
 - [Limits](https://github.com/PolyTech-Modding/PolyMod-API/wiki/Limits)
 
 ## Endpoints and Routes
@@ -7,3 +10,4 @@
 - [1 - Public Endpoints](https://github.com/PolyTech-Modding/PolyMod-API/wiki/1---Public-Endpoints)
   - [1.1 - Download](https://github.com/PolyTech-Modding/PolyMod-API/wiki/1.1---Download)
   - [1.2 - Get Mod](https://github.com/PolyTech-Modding/PolyMod-API/wiki/1.2-Get-Mod)
+  - [1.3 - Search](https://github.com/PolyTech-Modding/PolyMod/wiki/1.3-Search)
