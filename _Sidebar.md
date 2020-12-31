@@ -11,3 +11,4 @@
   - [1.1 - Download](https://github.com/PolyTech-Modding/PolyMod-API/wiki/1.1---Download)
   - [1.2 - Get Mod](https://github.com/PolyTech-Modding/PolyMod-API/wiki/1.2-Get-Mod)
   - [1.3 - Search](https://github.com/PolyTech-Modding/PolyMod/wiki/1.3-Search)
+- [2 - Restricted Endpoints](https://github.com/PolyTech-Modding/PolyMod/wiki/2---Restricted-Endpoints)
