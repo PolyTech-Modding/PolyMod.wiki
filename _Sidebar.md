@@ -13,6 +13,9 @@
   - [1.2 - Get Mod](https://github.com/PolyTech-Modding/PolyMod-API/wiki/1.2-Get-Mod)
   - [1.3 - Search](https://github.com/PolyTech-Modding/PolyMod/wiki/1.3-Search)
   - [1.4 - Me](https://github.com/PolyTech-Modding/PolyMod/wiki/1.4-Me)
+  - [1.5 - Teams](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5-Teams)
+    - [1.5.1 - Create](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5.1-Create)
+
 - [2 - Restricted Endpoints](https://github.com/PolyTech-Modding/PolyMod/wiki/2---Restricted-Endpoints)
   - [2.1 - Upload](https://github.com/PolyTech-Modding/PolyMod/wiki/2.1-Upload)
   - [2.2 - Verify](https://github.com/PolyTech-Modding/PolyMod/wiki/2.2-Verify)
