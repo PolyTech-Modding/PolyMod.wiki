@@ -15,6 +15,10 @@
   - [1.4 - Me](https://github.com/PolyTech-Modding/PolyMod/wiki/1.4-Me)
   - [1.5 - Teams](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5-Teams)
     - [1.5.1 - Create](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5.1-Create)
+    - [1.5.2 - Invite](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5.2-Invite)
+    - [1.5.3 - Transfer Mod](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5.3-Transfer-Mod)
+    - [1.5.4 - Join](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5.4-Join)
+    - [1.5.5 - Token](https://github.com/PolyTech-Modding/PolyMod/wiki/1.5.5-Token)
 
 - [2 - Restricted Endpoints](https://github.com/PolyTech-Modding/PolyMod/wiki/2---Restricted-Endpoints)
   - [2.1 - Upload](https://github.com/PolyTech-Modding/PolyMod/wiki/2.1-Upload)
